@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Web 65</title>
+
+<style>
+
+/* ===== BASE ===== */
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+    background:#111;
+    color:white;
+    text-align:center;
+}
+
+ul {
+      list-style-type: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      margin-left: auto;
+    }
+
+    ul li a {
+      display: block;
+      color: rgb(2, 2, 2);
+      padding: 20px;
+      text-decoration: none;
+
+    }
+    ul li a:hover {
+      background-color: rgba(0, 0, 0, 0.562);
+    }
+
+/* ===== ESTILOS JESSICA ===== */
+
+.encabezado{
+    text-align: center;
+    color: white;
+    padding: 20px;
+    background: linear-gradient(to right, rgba(0, 0, 0, 0.459), rgba(102, 18, 158, 0.521));
+    border-bottom: 3px solid rgba(255, 255, 255, 0.178);
+    box-shadow: 0 0 10px rgba(12, 10, 12, 0.548),
+                0 0 20px rgba(71, 5, 80, 0.329),
+                0 0 40px rgba(255, 0, 221, 0.61);
+    border-bottom: 2px solid white;
+}
+
+body{
+    background: url(imagenes/3c91385f30ffdc307f872d94a4a0dc10\ \(1\).jpg) no-repeat center/cover;
+}
+
+table{
+   width: 100%;
+   text-align: center;
+}
+
+.td{
+   width: 100%;
+   height: 200px;
+}
+
+.entorno{
+   display: flex;
+   justify-content: center;
+}
+
+.cubo{
+   border-radius: 20px;
+   background-color: rgba(66, 64, 64, 0.692);
+   margin-left: 10px;
+   padding: 10px;
+   text-align: center;
+   transition: .3s;
+   flex: 1;
+   cursor: pointer;
+    display: block;
+    color: rgb(255, 255, 255);
+}
+ .cubo a {
+    color: white;            /* Cambia el color a blanco */
+    text-decoration: none;   /* Quita la línea de abajo */
+}
+
+
+.cubo:hover{
+   flex: 1.5;
+   background-color: rgba(0, 0, 0, 0.466);
+}
+
+.par{
+   text-align: center;
+   font-size: 14px;
+   margin: 30px 0;
+   color: white;
+}
+
+.con{
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   height: 350px; 
+   width: 90%;
+   margin: 0 auto;
+   gap: 10px; 
+}
+
+.con div{
+   flex: 1;
+   height: 100%;
+   transition: all .4s ease;
+   border-radius: 30px;
+   background-position: center;
+   background-size: cover;
+}
+
+.con div:hover{
+   flex: 2; 
+}
+
+.info{
+   color: white;
+}
+
+.footer{
+   color: white;
+   background-color: rgba(0, 0, 0, 0.377);
+   padding: 5px;
+}
+
+.sinborde{
+   border: transparent;
+}
+
+audio{
+    width: 30%;
+    margin-top: 15px;
+    float: left;
+    margin-left: 20px;
+}
+/* ===== MEDIA QUERIES (AJUSTES ESPECÍFICOS PARA CELULAR) ===== */
+@media (max-width: 600px) {
+    .extra {
+        flex-direction: column;
+        align-items: center;
+    }
+    .extra img {
+        width: 80%;
+    }
+    .par {
+        font-size: 16px;
+        padding: 15px;
+    }
+    .con div:hover { flex: 1; } /* Desactiva expansión en móvil para evitar saltos */
+}
+
+/* Animaciones mantenidas */
+.slides{ display:flex; width:600%; animation: slide 18s infinite; }
+@keyframes slide{ 0%{margin-left:0;} 20%{margin-left:-100%;} 40%{margin-left:-200%;} 60%{margin-left:-300%;} 80%{margin-left:-400%;} 100%{margin-left:-500%;} }
+.zoom{ animation: zoom 3s infinite alternate; }
+@keyframes zoom{ from{transform:scale(1);} to{transform:scale(1.1);} }
+.float{ animation: float 3s infinite ease-in-out; }
+@keyframes float{ 0%, 100%{transform:translateY(0);} 50%{transform:translateY(-15px);} }
+
+/* ===== HAMBURGUESAS ===== */
+
+.slider{
+    width:500px;
+    height:500px;   /* mismo valor para mantener el cuadrado */
+    margin:40px auto;
+    overflow:hidden;
+    border-radius:15px;
+}
+.slides img{
+    width:100%;
+    height:100%;
+    object-fit:contain;   /* 🔥 muestra toda la imagen */
+    background:black;     /* opcional: relleno elegante */
+}
+.slides{
+    display:flex;
+    width:600%;
+    animation: slide 18s infinite;
+}
+
+@keyframes slide{
+    0%{margin-left:0;}
+    15%{margin-left:0;}
+    20%{margin-left:-100%;}
+    35%{margin-left:-100%;}
+    40%{margin-left:-200%;}
+    55%{margin-left:-200%;}
+    60%{margin-left:-300%;}
+    75%{margin-left:-300%;}
+    80%{margin-left:-400%;}
+    95%{margin-left:-400%;}
+    100%{margin-left:-500%;}
+}
+
+.extra{
+    display:flex;
+    justify-content:center;
+    gap:40px;
+    margin:50px;
+}
+
+.extra img{
+    width:250px;
+    border-radius:15px;
+}
+
+.zoom{
+    animation: zoom 3s infinite alternate;
+}
+
+@keyframes zoom{
+    from{transform:scale(1);}
+    to{transform:scale(1.2);}
+}
+
+.float{
+    animation: float 3s infinite ease-in-out;
+}
+
+@keyframes float{
+    0%{transform:translateY(0);}
+    50%{transform:translateY(-20px);}
+    100%{transform:translateY(0);}
+}
+
+h1{
+    margin-top:20px;
+    color:#ffcc00;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- ===== JESSICA ===== -->
+
+<!-- ENCABEZADO -->
+
+<div class="encabezado">
+    <h1>¡Bienvenida, Jessica!</h1>
+    <p>A su ritmo, sin presión y siempre brillando</p>
+</div>
+
+<!-- AUDIO ARRIBA -->
+<audio id="player" controls>
+    <source src="musica/SaveTik.io_7580707419500596487.mp3" type="audio/mpeg">
+</audio>
+
+<table>
+
+<tr style="background-color: rgba(102, 89, 89, 0);">
+
+<td width="50%" class="sinborde">
+    <img src="imagenes/045dde4d1b85e67c32f70a8604036460.jpg" width="20%">
+</td>
+
+<td class="sinborde">
+    <div class="entorno">
+        <div class="cubo" ><a href="https://jeferso419.github.io/pagiananan23/">LOKITA</a></div>
+        <div class="cubo"><a href="https://jeferso419.github.io/web-animada/">SONSITA</a></div>
+        <div class="cubo"><a href="https://jeferso419.github.io/weebb222/">TE</a></div>
+        <div class="cubo"><a href="https://jeferso419.github.io/pagina-243/">QUIERO</a></div>
+    </div>
+</td>
+
+</tr>
+
+<tr>
+<td colspan="2">
+<h1 class="par">
+Siempre en la suya, con esa risa que contagia,
+de las que hacen liviano hasta el peor día.
+Cabello rizado, mente clara, paso firme,
+de esas personas que no necesitan fingir ni subirse.
+</h1>
+</td>
+</tr>
+
+<tr>
+<td colspan="2" class="td">
+
+<div class="con">
+
+<div style="background-image:url(imagenes/657115887_914089044567781_940879130356630845_n.jpg)">
+<div class="info"><h4>para ti</h4><p>con mucho cariño</p></div>
+</div>
+
+<div style="background-image:url(imagenes/WhatsApp\ Image\ 2026-04-18\ at\ 16.30.31.jpeg)">
+<div class="info"><h4>TU MIRADA</h4><p>Dice cosas que las palabras no alcanzan</p></div>
+</div>
+
+<div style="background-image:url(imagenes/image.png)">
+<div class="info"><h4>SONRISA</h4><p>De esas que iluminan sin intentarlo</p></div>
+</div>
+
+<div style="background-image:url(imagenes/WhatsApp\ Image\ 2026-04-09\ at\ 11.13.09.jpeg)">
+<div class="info"><h4>TU FORMA</h4><p>Tan natural que parece perfecta</p></div>
+</div>
+
+</div>
+
+</td>
+</tr>
+
+<tr>
+<td class="info">
+<h3>poema</h3>
+<p>Rizo’ suelto’, como rutas que no se repiten, cada curva con historia, de esas que no se escriben. Con esa risa que cambia todo el ambiente, como luz silenciosa que se queda en la mente. Fuerte sin ruido, sin tener que explicarlo, de esas presencias que no necesitan forzarlo. Todo en ti refleja equilibrio y certeza, como quien ya entendió su propia firmeza. Y aunque lo tenga claro, lo digo de frente, hubo fallas mías que pesan más de lo aparente. Perdón si alguna vez no estuve a la altura, si alteré la calma que llevas tan pura. No es discurso vacío ni palabras al viento, es reconocer errores con todo el peso dentro. Porque gente como tú no se cruza dos veces, y menos con esa forma en que el mundo lo meces. No hablo de amor, hablo de algo más sincero, de valorar lo real, aunque llegue primero el error. De aprender en silencio lo que antes no veía, y entender lo importante cuando ya se sentía. Rizo’ con historia, carácter definido, de esas personas que dejan algo sin hacer ruido. Y si alguna vez fallé, queda claro hoy el porqué: no fue falta de intención… fue no saber hacerlo bien.</p>
+</td>
+
+<td>
+<img src="imagenes/482095288_623318613644827_1139698795885283602_n.jpg" width="45%">
+</td>
+</tr>
+
+
+</table>
+
+<!-- ===== HAMBURGUESAS ===== -->
+
+<h1>PARA MI LOKITA HERMOSA</h1>
+
+<div class="slider">
+<div class="slides">
+<img src="imagenes/482095288_623318613644827_1139698795885283602_n.jpg">
+<img src="imagenes/657115887_914089044567781_940879130356630845_n.jpg">
+<img src="imagenes/WhatsApp Image 2026-04-18 at 16.28.12.jpeg">
+<img src="imagenes/WhatsApp Image 2026-04-18 at 16.30.31.jpeg">
+<img src="imagenes/WhatsApp Image 2026-04-18 at 16.30.31.jpeg">
+<img src="imagenes/WhatsApp Image 2026-04-18 at 16.31.48.jpeg">
+</div>
+</div>
+
+<div class="extra">
+<img src="imagenes/WhatsApp Image 2026-04-18 at 16.30.31.jpeg" class="zoom">
+<img src="imagenes/WhatsApp Image 2026-04-18 at 16.31.48.jpeg" class="float">
+</div>
+
+<!-- ===== FOOTER AL FINAL ===== -->
+
+<div class="footer">
+<p><strong>sonsita:</strong> te se quiere</p>
+<p><strong>aunque</strong> loca</p>
+<p><strong>recontra</strong>xd</p>
+<p>© Todos los derechos reservados</p>
+</div>
+
+</body>
+</html>

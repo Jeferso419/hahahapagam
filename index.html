@@ -1,2 +1,519 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>pagina especial jessica</title>
+
+<style>
+
+/* ===== BASE ===== */
+body {
+    margin: 0;
+    font-family: 'Georgia', serif;
+    color: white;
+    text-align: center;
+    background: url("imagenes/3c91385f30ffdc307f872d94a4a0dc10 (1).jpg") no-repeat center/cover fixed;
+}
+
+ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    margin-left: auto;
+}
+
+ul li a {
+    display: block;
+    color: rgb(2, 2, 2);
+    padding: 20px;
+    text-decoration: none;
+}
+
+ul li a:hover {
+    background-color: rgba(0, 0, 0, 0.562);
+}
+
+/* ===== ENCABEZADO ===== */
+.encabezado {
+    text-align: center;
+    color: white;
+    padding: 50px 20px 35px;
+    background: linear-gradient(to right, rgba(0, 0, 0, 0.459), rgba(102, 18, 158, 0.521));
+    border-bottom: 3px solid rgba(255, 255, 255, 0.178);
+    box-shadow: 0 0 10px rgba(12, 10, 12, 0.548),
+                0 0 20px rgba(71, 5, 80, 0.329),
+                0 0 40px rgba(255, 0, 221, 0.61);
+    border-bottom: 2px solid white;
+}
+
+.encabezado h1 {
+    font-size: 3rem;
+    letter-spacing: 3px;
+    margin: 0 0 10px;
+    text-shadow: 0 0 20px rgba(255, 204, 0, 0.6);
+}
+
+.encabezado p {
+    font-size: 1.1rem;
+    font-style: italic;
+    opacity: 0.88;
+    margin: 0;
+    letter-spacing: 1px;
+}
+
+table {
+    width: 100%;
+    text-align: center;
+    border-collapse: collapse;
+}
+
+.td {
+    width: 100%;
+    height: 200px;
+}
+
+.entorno {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    padding: 0 10px;
+}
+
+.cubo {
+    border-radius: 14px;
+    background-color: rgba(66, 64, 64, 0.692);
+    padding: 14px 10px;
+    text-align: center;
+    transition: .3s;
+    flex: 1;
+    cursor: pointer;
+    display: block;
+    color: white;
+    letter-spacing: 1.5px;
+    font-weight: bold;
+    font-size: 0.85rem;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.cubo a {
+    color: white;
+    text-decoration: none;
+}
+
+.cubo:hover {
+    flex: 1.5;
+    background-color: rgba(102, 18, 158, 0.4);
+    border-color: rgba(255, 0, 221, 0.5);
+    box-shadow: 0 0 12px rgba(255, 0, 221, 0.3);
+}
+
+.par {
+    text-align: center;
+    font-size: 1rem;
+    margin: 30px 60px;
+    color: white;
+    font-style: italic;
+    line-height: 2;
+    letter-spacing: 0.5px;
+    background: rgba(0,0,0,0.25);
+    padding: 20px 40px;
+    border-radius: 12px;
+    border-left: 3px solid rgba(255, 0, 221, 0.5);
+    border-right: 3px solid rgba(255, 0, 221, 0.5);
+}
+
+.con {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 350px;
+    width: 90%;
+    margin: 0 auto;
+    gap: 10px;
+}
+
+.con div {
+    flex: 1;
+    height: 100%;
+    transition: all .4s ease;
+    border-radius: 30px;
+    background-position: center;
+    background-size: cover;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.4);
+}
+
+.con div:hover {
+    flex: 2;
+    box-shadow: 0 0 25px rgba(255, 0, 221, 0.35);
+}
+
+.info {
+    color: white;
+    background: linear-gradient(to top, rgba(0,0,0,0.65), transparent);
+    border-radius: 0 0 30px 30px;
+    padding: 30px 10px 12px;
+}
+
+.info h4 {
+    margin: 0 0 4px;
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.info p {
+    margin: 0;
+    font-size: 0.75rem;
+    opacity: 0.85;
+    font-style: italic;
+}
+
+.footer {
+    color: white;
+    background: linear-gradient(to right, rgba(0,0,0,0.5), rgba(102, 18, 158, 0.35));
+    padding: 25px;
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+    margin-top: 20px;
+    letter-spacing: 1px;
+}
+
+.footer p {
+    margin: 6px 0;
+    font-size: 0.9rem;
+}
+
+.sinborde {
+    border: transparent;
+    padding: 20px;
+}
+
+audio {
+    width: 30%;
+    margin-top: 15px;
+    float: left;
+    margin-left: 20px;
+    border-radius: 30px;
+}
+
+.poema-col {
+    padding: 20px 40px;
+    text-align: center;
+}
+
+.poema-col h3 {
+    color: #ffcc00;
+    font-size: 1.3rem;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-bottom: 15px;
+    text-shadow: 0 0 10px rgba(255, 204, 0, 0.4);
+}
+
+.poema-col p {
+    font-size: 0.95rem;
+    line-height: 1.9;
+    color: rgba(255,255,255,0.92);
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* ===== SLIDER ===== */
+.slider {
+    width: 500px;
+    height: 500px;
+    margin: 40px auto;
+    overflow: hidden;
+    border-radius: 15px;
+    box-shadow: 0 0 30px rgba(255, 0, 221, 0.3);
+}
+
+.slides img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    background: black;
+}
+
+.slides {
+    display: flex;
+    width: 600%;
+    animation: slide 18s infinite;
+}
+
+@keyframes slide {
+    0%   { margin-left: 0; }
+    15%  { margin-left: 0; }
+    20%  { margin-left: -100%; }
+    35%  { margin-left: -100%; }
+    40%  { margin-left: -200%; }
+    55%  { margin-left: -200%; }
+    60%  { margin-left: -300%; }
+    75%  { margin-left: -300%; }
+    80%  { margin-left: -400%; }
+    95%  { margin-left: -400%; }
+    100% { margin-left: -500%; }
+}
+
+.extra {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin: 50px;
+}
+
+.extra img {
+    width: 250px;
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(255, 0, 221, 0.25);
+}
+
+.zoom {
+    animation: zoom 3s infinite alternate;
+}
+
+@keyframes zoom {
+    from { transform: scale(1); }
+    to   { transform: scale(1.2); }
+}
+
+.float {
+    animation: float 3s infinite ease-in-out;
+}
+
+@keyframes float {
+    0%   { transform: translateY(0); }
+    50%  { transform: translateY(-20px); }
+    100% { transform: translateY(0); }
+}
+
+h1 {
+    margin-top: 20px;
+    color: #ffcc00;
+    text-shadow: 0 0 15px rgba(255, 204, 0, 0.4);
+    letter-spacing: 2px;
+}
+
+/* ===== RESPONSIVE MÓVIL ===== */
+@media (max-width: 768px) {
+
+    audio {
+        width: 90%;
+        float: none;
+        display: block;
+        margin: 15px auto;
+    }
+
+    table, tbody, tr, td {
+        display: block;
+        width: 100%;
+    }
+
+    .sinborde {
+        padding: 10px;
+    }
+
+    .sinborde img {
+        width: 45% !important;
+        border-radius: 50%;
+    }
+
+    .entorno {
+        flex-wrap: wrap;
+        gap: 8px;
+        padding: 0 15px;
+    }
+
+    .cubo {
+        flex: 1 1 40%;
+        padding: 12px 8px;
+        font-size: 0.8rem;
+    }
+
+    .par {
+        margin: 20px 15px;
+        padding: 15px 20px;
+        font-size: 0.9rem;
+    }
+
+    .con {
+        flex-direction: column;
+        height: auto;
+        width: 92%;
+        gap: 8px;
+    }
+
+    .con div {
+        height: 160px;
+        border-radius: 16px;
+        flex: none;
+        width: 100%;
+    }
+
+    .poema-col {
+        padding: 20px 18px;
+    }
+
+    td img[width="45%"] {
+        width: 75% !important;
+        display: block;
+        margin: 0 auto;
+    }
+
+    .slider {
+        width: 92vw;
+        height: 320px;
+    }
+
+    .slides img {
+        height: 320px;
+    }
+
+    .extra {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+        margin: 30px 15px;
+    }
+
+    .extra img {
+        width: 65vw;
+    }
+
+    h1 {
+        font-size: 1.3rem;
+    }
+
+    .encabezado h1 {
+        font-size: 1.8rem;
+    }
+
+    .encabezado p {
+        font-size: 0.95rem;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- ENCABEZADO -->
+<div class="encabezado">
+    <h1>¡Bienvenida, Jessica!</h1>
+    <p>A su ritmo, sin presión y siempre brillando</p>
+</div>
+
+<!-- AUDIO -->
+<audio id="player" controls>
+    <source src="musica/SaveTik.io_7580707419500596487.mp3" type="audio/mpeg">
+</audio>
+
+<table>
+
+<tr style="background-color: rgba(102, 89, 89, 0);">
+
+<td width="50%" class="sinborde">
+    <img src="imagenes/045dde4d1b85e67c32f70a8604036460.jpg" width="20%" style="border-radius: 50%; border: 3px solid rgba(255,255,255,0.25); box-shadow: 0 0 20px rgba(255,0,221,0.35);">
+</td>
+
+<td class="sinborde">
+    <div class="entorno">
+        <div class="cubo"><a href="https://jeferso419.github.io/pagiananan23/">LOKITA</a></div>
+        <div class="cubo"><a href="https://jeferso419.github.io/web-animada/">SONSITA</a></div>
+        <div class="cubo"><a href="https://jeferso419.github.io/weebb222/">TE</a></div>
+        <div class="cubo"><a href="https://jeferso419.github.io/pagina-243/">QUIERO</a></div>
+    </div>
+</td>
+
+</tr>
+
+<tr>
+<td colspan="2">
+<h1 class="par">
+Siempre en la suya, con esa risa que contagia,<br>
+de las que hacen liviano hasta el peor día.<br>
+Cabello rizado, mente clara, paso firme,<br>
+de esas personas que no necesitan fingir ni subirse.
+</h1>
+</td>
+</tr>
+
+<tr>
+<td colspan="2" class="td">
+<div class="con">
+
+<div style="background-image:url(imagenes/657115887_914089044567781_940879130356630845_n.jpg)">
+<div class="info"><h4>para ti</h4><p>con mucho cariño</p></div>
+</div>
+
+<div style="background-image:url(imagenes/WhatsApp\ Image\ 2026-04-18\ at\ 16.30.31.jpeg)">
+<div class="info"><h4>TU MIRADA</h4><p>Dice cosas que las palabras no alcanzan</p></div>
+</div>
+
+<div style="background-image:url(imagenes/image.png)">
+<div class="info"><h4>SONRISA</h4><p>De esas que iluminan sin intentarlo</p></div>
+</div>
+
+<div style="background-image:url(imagenes/WhatsApp\ Image\ 2026-04-09\ at\ 11.13.09.jpeg)">
+<div class="info"><h4>TU FORMA</h4><p>Tan natural que parece perfecta</p></div>
+</div>
+
+</div>
+</td>
+</tr>
+
+<tr>
+<td class="poema-col">
+<h3>poema</h3>
+<p>Rizo' suelto', como rutas que no se repiten, cada curva con historia,
+de esas que no se escriben. Con esa risa que cambia todo el ambiente,
+como luz silenciosa que se queda en la mente. Fuerte sin ruido, sin tener que explicarlo,
+de esas presencias que no necesitan forzarlo. Todo en ti refleja equilibrio y certeza,
+como quien ya entendió su propia firmeza. Y aunque lo tenga claro, lo digo de frente,
+hubo fallas mías que pesan más de lo aparente. Perdón si alguna vez no estuve a la altura,
+si alteré la calma que llevas tan pura. No es discurso vacío ni palabras al viento,
+es reconocer errores con todo el peso dentro. Porque gente como tú no se cruza dos veces,
+y menos con esa forma en que el mundo lo meces. No hablo de amor, hablo de algo más sincero,
+de valorar lo real, aunque llegue primero el error. De aprender en silencio lo que antes no veía,
+y entender lo importante cuando ya se sentía. Rizo' con historia, carácter definido,
+de esas personas que dejan algo sin hacer ruido. Y si alguna vez fallé, queda claro hoy el porqué:
+no fue falta de intención… fue no saber hacerlo bien.</p>
+</td>
+
+<td>
+<img src="imagenes/482095288_623318613644827_1139698795885283602_n.jpg" width="45%" style="border-radius: 15px; box-shadow: 0 0 25px rgba(255,0,221,0.3);">
+</td>
+</tr>
+
+</table>
+
+<h1>PARA MI LOKITA HERMOSA</h1>
+
+<div class="slider">
+<div class="slides">
+<img src="imagenes/482095288_623318613644827_1139698795885283602_n.jpg">
+<img src="imagenes/657115887_914089044567781_940879130356630845_n.jpg">
+<img src="imagenes/WhatsApp Image 2026-04-18 at 16.28.12.jpeg">
+<img src="imagenes/WhatsApp Image 2026-04-18 at 16.30.31.jpeg">
+<img src="imagenes/WhatsApp Image 2026-04-18 at 16.30.31.jpeg">
+<img src="imagenes/WhatsApp Image 2026-04-18 at 16.31.48.jpeg">
+</div>
+</div>
+
+<div class="extra">
+<img src="imagenes/WhatsApp Image 2026-04-18 at 16.30.31.jpeg" class="zoom">
+<img src="imagenes/WhatsApp Image 2026-04-18 at 16.31.48.jpeg" class="float">
+</div>
+
+<div class="footer">
+<p><strong>sonsita:</strong> te se quiere</p>
+<p><strong>aunque</strong> loca</p>
+<p><strong>recontra</strong> xd</p>
+<p>© Todos los derechos reservados</p>
+</div>
+
 </body>
 </html>
